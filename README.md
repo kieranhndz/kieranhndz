@@ -2,7 +2,7 @@
 
 southampton | bsc business analytics
 
-data / risk analytics, stats, ml possibly? occasionally things that aren't related to those at all, like ↓
+data/risk analytics, stats, ml possibly? occasionally things that aren't related to those at all, like ↓
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/kieranhndz/ascii-art/main/assets/jellyfish.gif?v=2" alt="jellyfish ascii" width="580" />
@@ -11,7 +11,7 @@ data / risk analytics, stats, ml possibly? occasionally things that aren't relat
 ### currently doing what?
 - python, numpy, pandas
 - statistics + more maths
-- data and risk analytics
+- practicing data analytics projects
 - random scripts and stuff
 
 ### elsewhere
