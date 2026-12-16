@@ -1,4 +1,4 @@
-# kieran
+## kieran
 
 southampton / bsc business analytics
 
@@ -6,13 +6,13 @@ data / risk analytics, stats, ml possibly? occasionally things that aren't relat
 
 ![jellyfish ascii](https://raw.githubusercontent.com/kieranhndz/ascii-art/main/assets/jellyfish.gif)
 
-## currently doing what?
+### currently doing what?
 - python, numpy, pandas
 - statistics + more maths
 - data and risk analytics
 - ml hopefully in the future
 
-## elsewhere
+### elsewhere
 ig -> kieran.hndz
 
 discord -> mychoppasfunny
