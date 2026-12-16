@@ -14,4 +14,5 @@ data / risk analytics, stats, ml possibly? occasionally things that aren't relat
 
 ## elsewhere
 ig -> kieran.hndz
+
 discord -> mychoppasfunny
