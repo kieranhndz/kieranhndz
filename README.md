@@ -4,7 +4,9 @@ southampton | bsc business analytics
 
 data / risk analytics, stats, ml possibly? occasionally things that aren't related to those at all, like ↓
 
-<img src="https://raw.githubusercontent.com/kieranhndz/ascii-art/main/assets/jellyfish.gif" alt="jellyfish ascii" width="380" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kieranhndz/ascii-art/main/assets/jellyfish.gif?v=2" alt="jellyfish ascii" width="580" />
+</p>
 
 ### currently doing what?
 - python, numpy, pandas
