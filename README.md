@@ -18,3 +18,5 @@ data/risk analytics, stats, ml possibly? occasionally things that aren't related
 ig -> kieran.hndz
 
 discord -> mychoppasfunny
+
+email -> kieranhndz@gmail.com
