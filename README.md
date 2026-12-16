@@ -4,6 +4,7 @@
 
 # me !
 southampton | bsc business analytics
+
 data/risk analytics, markets, ml maybe, val, gd
 
 - ig -> kieran.hndz
