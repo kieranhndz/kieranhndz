@@ -15,8 +15,6 @@ data/risk analytics, stats, ml possibly? occasionally things that aren't related
 - random scripts and stuff
 
 ### elsewhere
-ig -> kieran.hndz
-
-discord -> mychoppasfunny
-
+ig -> kieran.hndz\
+discord -> mychoppasfunny\
 email -> kieranhndz@gmail.com
