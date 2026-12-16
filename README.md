@@ -1,6 +1,6 @@
 ## kieran
 
-southampton / bsc business analytics
+southampton | bsc business analytics
 
 data / risk analytics, stats, ml possibly? occasionally things that aren't related to those at all, like ↓
 
@@ -10,7 +10,7 @@ data / risk analytics, stats, ml possibly? occasionally things that aren't relat
 - python, numpy, pandas
 - statistics + more maths
 - data and risk analytics
-- ml hopefully in the future
+- random scripts and stuff
 
 ### elsewhere
 ig -> kieran.hndz
