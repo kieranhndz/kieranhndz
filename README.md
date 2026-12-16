@@ -1,8 +1,8 @@
-# kieran (aka chopper / mychoppersfunny / kdot)
+# kieran
 
 ![jellyfish ascii](https://raw.githubusercontent.com/kieranhndz/ascii-art/main/assets/jellyfish.gif)
 
-# me !
+# me
 southampton | bsc business analytics
 
 data/risk analytics, markets, ml maybe, val, gd
